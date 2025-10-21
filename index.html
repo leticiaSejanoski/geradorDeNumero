@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Gerador de número</title>
+</head>
+
+<body>
+    <h1>Gerador de número aleatório</h1>
+    
+    <main>
+                <section class="container" action="" method="get">
+                <div class="caixas">
+                    <label for="numMin">Minimo:</label>
+                    <input type="number" name="numMin" id="numMin">
+                </div>
+                <div class="caixas">
+                    <label for="numMax">Máximo:</label>
+                    <input type="number" name="numMax" id="numMax">
+                </div>
+                <div class="botao">
+                    <button onclick="gerarNumeroAleatorio()">Gerar número</button>
+                </div>
+
+                <div class="numero">
+                    <p id="resultado">?</p>
+                </div>
+            </section>
+            </main>
+        <script src="script.js"></script>
+</body>
+
+</html>

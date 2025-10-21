@@ -1,0 +1,100 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap');
+
+:root {
+    --fonte-principal: 'Rubik Bubbles', sans-serif;
+    --fonte-secundaria: sans-serif;
+    --cor-texto: #b33951;
+    --cor-resultado: #91c7b1;
+    --cor-fundo: #f1f7ed;
+    --cor-caixas: #54494b;
+    --cor-botao:#54494b;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: var(--fonte-principal);
+   font-weight: lighter;
+   background-color: var(--cor-fundo);
+
+}
+
+h1 {
+    font-weight: lighter;
+    margin: auto;
+    text-align: center;
+    padding: 50px;
+    color: var(--cor-texto);
+}
+
+.container {
+    background-color: #ffa42e9a;
+    min-width: 400px;
+    max-width: 600px;
+    height: 100px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 3px 3px #af7e3df6;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.caixas {
+    padding-left: 10px;
+    text-align: center;
+    margin: 20px;
+    
+
+}
+
+.caixas>input {
+    width: 120px;
+    background-color: var(--cor-fundo);
+    border: 2px solid #af7e3df6;
+}
+
+.botao {
+    text-align: center;
+    margin: auto;
+    margin-top: 60px;
+}
+
+div>button {
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    box-shadow: 3px 3px #000000d8;
+    background-color: var(--cor-botao);
+    cursor: pointer;
+}
+
+.numero {
+    position: absolute;
+    width: 255px;
+    height: 255px;
+    margin: 75px;
+    margin-top: 50px;
+    border-radius: 50%;
+    background-color: var(--cor-resultado);
+    border: 2px solid #739b8b;
+
+}
+
+#resultado {
+    position: relative;
+    top: 50%;
+    margin-top: -25%;
+    text-align: center;
+    font-size: 90px;
+    color: var(--cor-texto);
+}
+
